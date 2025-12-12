@@ -1,0 +1,2 @@
+start cmd.exe /k "cd C:\Program Files\MongoDB\Server\8.2\bin && mongod.exe --dbpath C:\data\db"
+start cmd.exe /k "cd C:\Users\verdu\Documents\INGENIERIA_Desarrollo_Software\8_CUATRIMESTRE\DESARROLLO_SOFTWARE_BACKEND_2\mexicanRedSocial && npm start"
